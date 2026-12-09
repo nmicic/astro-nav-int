@@ -1,6 +1,6 @@
 # astro-nav-int - celestial sight reduction in integer math
 
-**Author:** Nenad Micic, Belgium -- [LinkedIn](https://be.linkedin.com/in/nenadmicic) · [ORCID](https://orcid.org/0009-0005-6816-8621) · [Citation and BibTeX](citation.md)
+**Author:** Nenad Micic, Belgium -- [LinkedIn](https://be.linkedin.com/in/nenadmicic) · [ORCID](https://orcid.org/0009-0005-6816-8621) · [Citation and BibTeX](citation.md) · [All versions on Zenodo](https://doi.org/10.5281/zenodo.25017405)
 
 Celestial navigation answers "where am I?" with a sextant, a clock, and
 an almanac: measure how high a star, the Sun, or the Moon stands above
