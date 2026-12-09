@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use astro-nav-int, please cite this software revision."
+type: software
+title: "Celestial sight reduction and position fixes in fixed-point C99 (astro-nav-int)"
+authors:
+  - family-names: "Mićić"
+    given-names: "Nenad"
+    orcid: "https://orcid.org/0009-0005-6816-8621"
+repository-code: "https://github.com/nmicic/astro-nav-int"
+commit: "8e9d94791864f6329e3ef9275741fb190d714c78"
+url: "https://github.com/nmicic/astro-nav-int/tree/8e9d94791864f6329e3ef9275741fb190d714c78"
+license: Apache-2.0
+abstract: >-
+  This C99 library computes almanac positions for the Sun, Moon and stars,
+  corrects sextant readings and calculates position fixes using fixed-point
+  arithmetic. It extends the Q16.48 arithmetic in int-llm's fp_math.h with
+  a portable backend that represents 128-bit intermediates with two 64-bit limbs.
+keywords:
+  - celestial navigation
+  - sight reduction
+  - fixed-point arithmetic
+  - C99
+references:
+  - type: software
+    title: "Q16.48 MicroGPT training and TinyLlama inference in C (int-llm)"
+    authors:
+      - family-names: "Mićić"
+        given-names: "Nenad"
+        orcid: "https://orcid.org/0009-0005-6816-8621"
+    scope: "Source of the Q16.48 fp_math.h header adapted by astro-nav-int."
+    repository-code: "https://github.com/nmicic/int-llm"
+    commit: "8b16a00bb9126d2a99db9ad7683c3c064b9eb7fc"
+    url: "https://github.com/nmicic/int-llm/blob/8b16a00bb9126d2a99db9ad7683c3c064b9eb7fc/fp_math.h"
