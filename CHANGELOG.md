@@ -9,6 +9,12 @@ bit of its 4096-case schedule (`make test` separately pins selected
 CLI transcripts), and a change to the golden hash is a documented
 event, not drift.
 
+## v0.1.1 — 9 December 2026
+
+- Fixed random-number evaluation order in the embedded profile tests.
+- Added the visual guide and hardware run records, including the Arduino MKR Zero and Freenove UNO R4.
+- Added the software citation and credited the source revision of the fixed-point arithmetic.
+
 ## v0.1.0 — initial public release
 
 First public snapshot of the integer-only celestial sight-reduction

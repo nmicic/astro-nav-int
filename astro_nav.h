@@ -18,7 +18,7 @@
  * on them. */
 #define ASTRO_NAV_VERSION_MAJOR 0
 #define ASTRO_NAV_VERSION_MINOR 1
-#define ASTRO_NAV_VERSION_PATCH 0
+#define ASTRO_NAV_VERSION_PATCH 1
 
 /* Public angles are signed integer centidegrees: 100 = 1 degree.
  * Latitude/declination are north-positive. Longitude is east-positive.

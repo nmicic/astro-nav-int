@@ -1,14 +1,15 @@
 cff-version: 1.2.0
-message: "If you use astro-nav-int, please cite this software revision."
+message: "If you use astro-nav-int, please cite this release."
 type: software
 title: "Celestial sight reduction and position fixes in fixed-point C99 (astro-nav-int)"
 authors:
   - family-names: "Mićić"
     given-names: "Nenad"
     orcid: "https://orcid.org/0009-0005-6816-8621"
+version: "0.1.1"
+date-released: "2026-12-09"
 repository-code: "https://github.com/nmicic/astro-nav-int"
-commit: "8e9d94791864f6329e3ef9275741fb190d714c78"
-url: "https://github.com/nmicic/astro-nav-int/tree/8e9d94791864f6329e3ef9275741fb190d714c78"
+url: "https://github.com/nmicic/astro-nav-int/tree/v0.1.1"
 license: Apache-2.0
 abstract: >-
   This C99 library computes almanac positions for the Sun, Moon and stars,
